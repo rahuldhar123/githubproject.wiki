@@ -88,7 +88,9 @@ UML DIAGRAMS:
 2.Sequence Diagram:
 
 ![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/New%20Sequence%20Diagram%20for%20Login%20%26%20Register.png)
- 
+
+3. Firebase
+![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/pic/OUTPUT%20SCREENS/firebase.PNG)
 OUTPUT:
 
 **Login page**
