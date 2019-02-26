@@ -42,14 +42,14 @@ online, or deploy it online.
  
 **Schedule for four increments:**
 ![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/Zenhub%20increments.PNG)
-Project Timeliness:
+**Project Timeliness:**
 
 The below are the issues raised during the increment-1 and moved them to closed state once the
  
 individual task is done.
 
 
-BURNDOWN CHART:
+**BURNDOWN CHART:**
 
 1.	Design and Architecture
 
@@ -60,9 +60,9 @@ BURNDOWN CHART:
 ![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/pic/OUTPUT%20SCREENS/Burndown.PNG)
 
 
-FIRST INCREMENT REPORT:
+**FIRST INCREMENT REPORT:**
 
-INTRODUCTION: 
+**INTRODUCTION:** 
 
 A web application that avails users to register with valid credentials. We have setup Firebase 
 Authentication and Firebase DB that stores credentials of the users.
