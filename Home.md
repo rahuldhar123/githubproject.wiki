@@ -112,7 +112,7 @@ OUTPUT:
 **fireauthservice**
 ![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/pic/OUTPUT%20SCREENS/fireauthservice.PNG)
 **appModule**
- 
+ ![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/pic/OUTPUT%20SCREENS/app_module.PNG)
 
 
 
