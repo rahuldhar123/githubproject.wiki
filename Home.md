@@ -1,30 +1,32 @@
-CS5551-ADVANCED SOFTWARE ENGINEERING
-   	    PROJECT INCREMENT-1 REPORT
+                                            **CS5551-ADVANCED SOFTWARE ENGINEERING**
+   	                                         **PROJECT INCREMENT-1 REPORT**
 
-TITLE: A “GitHub” for Deep Learning Models: Online Host, Visualization, and Deployment.
-TEAM NAME: CODE BREAKERS
-TEAM ID: 5
-TEAM MEMBERS: 1. TEJA DEVARAPALLI
-	      2. RAHUL DHAMERLA
-              3.GOPI CHAND BODEPUDI
-              4.VASUDEVA MADALA	
+**TITLE:** A “GitHub” for Deep Learning Models: Online Host, Visualization, and Deployment.
+**TEAM NAME:** CODE BREAKERS
+**TEAM ID:** 5
+**TEAM MEMBERS:**
+ 1. TEJA DEVARAPALLI
+ 2. RAHUL DHAMERLA
+ 3. GOPI CHAND BODEPUDI
+ 4. VASUDEVA MADALA	
 
-INTRODUCTION:
+**INTRODUCTION:**
+
 This project aims to create a hosting service similar to GitHub that allows users to host their trained 
 models, share them with the public, search for models, rank the models, allow model download, and 
 online testing and deployment. 
 
-PROJECT GOAL AND OBJECTIVES:
+**PROJECT GOAL AND OBJECTIVES:**
 We developed a web application similar to ‘GitHub’ for users where they can host their models and 
 providing access for them to download the models and rate them accordingly.
 
-MOTIVATION:
+**MOTIVATION:**
 With the advances in deep learning applications, sharing the trained models online becomes a critical 
 component of the overall deep learning lifecycle. Currently, trained models are share on private websites 
 or dumped into storage services like GitHub, which cannot visualize the model and its metadata, test it 
 online, or deploy it online.
 
-SYSTEM REQUIREMENTS:
+**SYSTEM REQUIREMENTS:**
 •	A hosting website. Users can create accounts and have profiles, similar to a social network, or GitHub. 
 •	Users can upload their trained models to the website. 
 •	Users can “like” or “vote” up and down for models, comment on them and submit issues on a model (or report a model)
@@ -33,14 +35,9 @@ SYSTEM REQUIREMENTS:
 
 
 
-PROJECT PLAN USING ZEN HUB TOOLS:
+**PROJECT PLAN USING ZEN HUB TOOLS:**
  
-Schedule for four increments:
-
- 
-
-
-
+**Schedule for four increments:**
 
 
 Project Timeliness:
