@@ -67,7 +67,7 @@ individual task is done.
 A web application that avails users to register with valid credentials. We have setup Firebase 
 Authentication and Firebase DB that stores credentials of the users.
 
-TECHNOLOGIES USED:
+**TECHNOLOGIES USED:**
 	HTML5, CSS3 
 	BOOTSTRAP
 	ANGULAR7
