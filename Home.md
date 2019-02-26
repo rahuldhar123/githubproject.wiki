@@ -38,24 +38,12 @@ online, or deploy it online.
 **PROJECT PLAN USING ZEN HUB TOOLS:**
  
 **Schedule for four increments:**
-
-
+![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/Zenhub%20increments.PNG)
 Project Timeliness:
 
 The below are the issues raised during the increment-1 and moved them to closed state once the
  
 individual task is done.
-
-
-
-
-
-
-
-
-
- 
-
 
 
 BURNDOWN CHART:
@@ -92,31 +80,38 @@ TECHNOLOGIES USED:
 UML DIAGRAMS:
 
 1.Class Diagram:
-
-
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
+![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/Class%20Diagram.png)
 
 2.Sequence Diagram:
 
-
+![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/New%20Sequence%20Diagram%20for%20Login%20%26%20Register.png)
  
-
 OUTPUT:
+
+**Login page**
+![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/pic/OUTPUT%20SCREENS/login.PNG)
+
+**Register page**
+![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/pic/OUTPUT%20SCREENS/register.PNG)
  
- 
+ **Home page**
+![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/pic/OUTPUT%20SCREENS/home_output.PNG)
+
+**Home.html**
+![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/pic/OUTPUT%20SCREENS/home.component.PNG)
+**Home.ts**
+![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/pic/OUTPUT%20SCREENS/home.omponent_ts.PNG)
+**Login.html**
+![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/pic/OUTPUT%20SCREENS/login_html.PNG)
+**Login.ts**
+![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/pic/OUTPUT%20SCREENS/login_ts.PNG)
+**Register.html**
+![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/pic/OUTPUT%20SCREENS/register_html.PNG)
+**Register.ts**
+![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/pic/OUTPUT%20SCREENS/register_ts.PNG)
+**fireauthservice**
+![](https://raw.githubusercontent.com/rahuldhar123/githubproject/master/pic/OUTPUT%20SCREENS/fireauthservice.PNG)
+**appModule**
  
 
 
